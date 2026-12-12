@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "prove-it-works",
+  "owner": "leopolicastro",
+  "repo": "agent-skills",
+  "path": "skills/prove-it-works",
+  "branch": "main",
+  "sha": "834e1b2ad7d50aca66bcb144da090502a89fdb0e",
+  "source": "manual"
+}

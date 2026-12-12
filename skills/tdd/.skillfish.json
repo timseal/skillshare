@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "tdd",
+  "owner": "leopolicastro",
+  "repo": "agent-skills",
+  "path": "skills/tdd",
+  "branch": "main",
+  "sha": "fd56d1ac077181b2d39facb6512b42f999b70979",
+  "source": "manual"
+}
